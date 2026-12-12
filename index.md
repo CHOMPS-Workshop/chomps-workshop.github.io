@@ -7,7 +7,7 @@
 # <h3 class="blackpar_title">(Models, Training and Inference)</h3>
 layout: home
 ---
-<div style="font-family: 'Source Sans', sans-serif; background: linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5)), url('images/athens-2.jpg') no-repeat; background-size: cover;">
+<div style="font-family: 'Source Sans', sans-serif; background: linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5)), url('images/athens-6.jpg') no-repeat; background-size: cover;">
 	<center>
 		<br><br>
 		<h2 class="blackpar_title">CHOMPS 2027</h2>
@@ -25,6 +25,7 @@ layout: home
 <hr  style="color: rgb(92, 242, 117);">
 <p>
 <ul>
+	<li> <b>[12th December, 2026]</b> 🔊 <a href="https://www.aclweb.org/adminwiki/index.php/ACL_Policy_on_Publication_Ethics#Guidelines_for_Generative_Assistance_in_Authorship">Guidelines for Generative Assistance in Authorship</a> for paper submission are added!</li>
 	<li> <b>[24th November, 2026]</b> 🔊 Paper submission deadlines are updated!</li>
 	<li> <b>[24th November, 2026]</b> SHROOM-Voodoo is moving to another venue, for more info check out <a href="https://helsinki-nlp.github.io/shroom/"> *SHROOM homepage</a>!</li>
 	<li> <b>[19th October, 2026]</b> 🔊 Paper submission are open!!!</li>
@@ -52,6 +53,28 @@ layout: home
 
 
 <br>
+
+<!-- Special Track Announcement -->
+<div style="background_title: #fff4e8;
+            border-left: 5px solid #d46e00;
+            border-radius: 8px;
+            padding: 14px 22px;
+            margin: 20px 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
+
+<h3 style="margin: 0 0 6px; color: #a44700;">
+        🩺 Special Track on Medical Domain</h3>
+
+<p style="margin: 0; line-height: 1.6;">
+        We particularly welcome submissions addressing
+        <b>hallucination detection, evaluation, and mitigation
+        in medical and healthcare applications</b>, where
+        factuality and reliability are critical.
+</p>
+</div>
+
+<br>
+
 
 <h2 class="blackpar_title" id="imp_dates">Important dates</h2>
 <hr  style="color: rgb(212, 110, 0);">
@@ -116,7 +139,9 @@ These policies aim to distribute reviewing responsibilities fairly, maintain rev
 
 <p><b>Submission Format:</b> Paper submissions must use the official ACL style templates, which are available either as an <a href="https://www.overleaf.com/latex/templates/association-for-computational-linguistics-acl-conference/jvxskxpnznfj">Overleaf template</a> or via <a href="https://github.com/acl-org/acl-style-files" a>downloading LaTeX or Word files</a>. We strongly encourage participants to use the LaTeX template. All submissions must be in PDF format and must conform to the official style guidelines, which are contained in these template files. For anonymity policy, we follow the <a href="https://aclrollingreview.org/anonymity/" a>ARR anonimity policy</a>. For additional submission instructions, please check the <a href="https://www.aclweb.org/adminwiki/index.php?title=ACL_Author_Guidelines" a>Author Guidelines</a>.</p>
 
-<p><b>Submissions' Site:</b> (a) via <a href="https://openreview.net/group?id=eacl.org/EACL/2027/Workshop/CHOMPS&referrer=%5BHomepage%5D(%2F)" a>Direct submission</a> (b) via <a href="https://openreview.net/group?id=eacl.org/EACL/2027/Workshop/CHOMPS_ARR_Commitment&referrer=%5BHomepage%5D(%2F)" a>ARR commitement</a> (c) via <a href="https://forms.gle/vG3AXX6dYLgRqb537" a>Dissemination Google Form</a></p>
+<p><b>Submissions' Site:</b> (a) via <a href="https://openreview.net/group?id=eacl.org/EACL/2027/Workshop/CHOMPS&referrer=%5BHomepage%5D(%2F)" a>Direct submission</a> (b) via <a href="https://openreview.net/group?id=eacl.org/EACL/2027/Workshop/CHOMPS_ARR_Commitment&referrer=%5BHomepage%5D(%2F)" a>ARR commitement</a> (c) via <a href="https://forms.gle/vG3AXX6dYLgRqb537" a>Dissemination Google Form</a>
+
+🚫 Note: AI-generated papers aren't allowed under ACL policy, and obvious cases will be desk rejected without review. Read more: <a href="https://www.aclweb.org/adminwiki/index.php/ACL_Policy_on_Publication_Ethics#Guidelines_for_Generative_Assistance_in_Authorship" a>Guidelines for Generative Assistance in Authorship.</a> </p>
 <br>
 
 <!--Confirmed Speakers-->
