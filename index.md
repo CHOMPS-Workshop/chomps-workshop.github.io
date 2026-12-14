@@ -25,6 +25,7 @@ layout: home
 <hr  style="color: rgb(92, 242, 117);">
 <p>
 <ul>
+	<li> <b>[14th December, 2026] </b> 🔊 CHOMPS <a href="https://chomps-workshop.github.io/faq.html">FAQs</a> are uploaded!</li>
 	<li> <b>[12th December, 2026]</b> 🔊 <a href="https://www.aclweb.org/adminwiki/index.php/ACL_Policy_on_Publication_Ethics#Guidelines_for_Generative_Assistance_in_Authorship">Guidelines for Generative Assistance in Authorship</a> for paper submission are added!</li>
 	<li> <b>[24th November, 2026]</b> 🔊 Paper submission deadlines are updated!</li>
 	<li> <b>[24th November, 2026]</b> SHROOM-Voodoo is moving to another venue, for more info check out <a href="https://helsinki-nlp.github.io/shroom/"> *SHROOM homepage</a>!</li>
