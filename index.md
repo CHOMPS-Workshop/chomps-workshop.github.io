@@ -158,6 +158,15 @@ These policies aim to distribute reviewing responsibilities fairly, maintain rev
 <p>
 {% include organizers.html %}
 </p>
+
+<br>
+
+<!-- Frequently Asked Questions -->
+<h2 class="blackpar_title" id="faq">Frequently Asked Questions (FAQs)</h2>
+<hr style="color: rgb(212, 110, 0);">
+<p>
+{% include faq.html %}
+</p>
 <br>
 
 
