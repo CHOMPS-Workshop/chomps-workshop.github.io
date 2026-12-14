@@ -24,7 +24,7 @@
   url: index.html#previous_editions
 #- title: Schedule
 #  url: index.html#schedule
-#- title: Accepted papers
-#  url: accepted_papers.html
+- title: FAQs
+  url: faq.html
 # - title: Poster session
 #   url: TBA
